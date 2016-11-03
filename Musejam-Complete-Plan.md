@@ -28,10 +28,6 @@ These are out of the box ideas which might help us growth really quickly.
 ###[Content](Content)
 - [Human Resource](#Human Resource)
 - [Overall Costings](#Overall Costings)
-
-###[Legal](#legal)
-- [Human Resource](#Human Resource) 
-- [Overall Costings](#Overall Costings)
   
 ###[Operations](#Operations)
 - [Infrastructure](#Infrastructure)
