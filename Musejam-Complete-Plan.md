@@ -101,7 +101,7 @@ Promotion Activities in Venue
 
 ***Third Strategy***
 
-Take Over Registeration Process for College Music Events & Festivals
+Take Over Registration Process for College Music Events & Festivals
 
 We have done this activity with 2 colleges where we took over their registeration process and allowed the artists to apply to various college competitions. This test run gave us 150 bands and some 500 users in 3 days. 
 
@@ -123,7 +123,7 @@ We have divided Musejam's next year into 3 phases i.e Ready, Set, and Go.
 
 ###(November 2016 to February 2017)
 
-_In Ready phase, we plan to focus on launching Musejam properly, onboard strategic investors and start working with venues to tap into their customers and fans. Below are a list of major benchmarks we plan to achieve._
+_In Ready phase, we plan to focus on launch Musejam properly, onboard strategic investors and start working with venues to tap into their customers and fans. Below are a list of major benchmarks we plan to achieve._
 
 1. Launch the Mobile app for Android and IOS with an event. 
 
